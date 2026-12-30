@@ -1,1 +1,39 @@
-{"language":"Українська","choose":"Виберіть мову"}
+{
+ "_meta": {"primary": "uk", "dateLocale": "uk_UA"},
+ "uk": {
+  "chooseLanguage": "Виберіть мову", "langLocal": "Українська",
+  "appearance": "Оформлення", "light": "Світла", "dark": "Темна",
+  "connection": "Підключення", "serverUrl": "Адреса Home Assistant", "token": "Токен доступу",
+  "demoMode": "Автономне демо", "httpWarning": "Лише перегляд. HTTP не шифрує токен: використовуйте лише домашню мережу.",
+  "yourDevices": "Ваші пристрої", "continueBtn": "Продовжити", "done": "Готово", "back": "Назад",
+  "home": "Дім", "devicesTab": "Пристрої", "settings": "Параметри",
+  "language": "Мова", "theme": "Тема", "standbyNow": "Режим очікування зараз",
+  "resetOnboarding": "Пройти налаштування спочатку", "logout": "Скинути демо",
+  "search": "Пошук", "outdoor": "Надворі", "indoor": "Вдома",
+  "on": "Увімкнено", "off": "Вимкнено", "closed": "Зачинені", "ok": "OK",
+  "turnOn": "Увімкнути", "turnOff": "Вимкнути", "cancel": "Скасувати", "confirm": "Підтвердити",
+  "charging": "Заряджається", "charged": "Заряджено", "tapToWake": "Торкніться екрана для керування",
+  "demoNote": "Демо · дані вигадані",
+  "dev_lamp": "Торшер", "dev_socket": "Розетка", "dev_temp": "Термометр Tuya",
+  "dev_door": "Двері", "dev_fan": "Вентилятор", "dev_strip": "Підсвітка кухні",
+  "room_living": "Вітальня", "room_kitchen": "Кухня", "room_hall": "Передпокій"
+ },
+ "en": {
+  "chooseLanguage": "Choose a language", "langLocal": "Українська",
+  "appearance": "Appearance", "light": "Light", "dark": "Dark",
+  "connection": "Connection", "serverUrl": "Home Assistant URL", "token": "Access token",
+  "demoMode": "Offline demo", "httpWarning": "Read only here. HTTP does not encrypt your token: use a trusted home network only.",
+  "yourDevices": "Your devices", "continueBtn": "Continue", "done": "Done", "back": "Back",
+  "home": "Home", "devicesTab": "Devices", "settings": "Settings",
+  "language": "Language", "theme": "Theme", "standbyNow": "Standby now",
+  "resetOnboarding": "Run setup again", "logout": "Reset demo",
+  "search": "Search", "outdoor": "Outside", "indoor": "Indoor",
+  "on": "On", "off": "Off", "closed": "Closed", "ok": "OK",
+  "turnOn": "Turn on", "turnOff": "Turn off", "cancel": "Cancel", "confirm": "Confirm",
+  "charging": "Charging", "charged": "Charged", "tapToWake": "Tap screen to control",
+  "demoNote": "Demo · simulated data",
+  "dev_lamp": "Floor lamp", "dev_socket": "Outlet", "dev_temp": "Tuya thermometer",
+  "dev_door": "Door", "dev_fan": "Fan", "dev_strip": "Kitchen strip",
+  "room_living": "Living room", "room_kitchen": "Kitchen", "room_hall": "Hall"
+ }
+}
