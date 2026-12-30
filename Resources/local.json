@@ -1,6 +1,7 @@
 {
  "_meta": {"primary": "uk", "dateLocale": "uk_UA"},
  "uk": {
+  "passwordLogin":"Увійти через Yoko","loginError":"Помилка входу або мережі","snapshot":"Знімок станів",
   "dayLevel":"Яскравість удень","nightLevel":"Яскравість уночі","dayStart":"Початок дня","nightStart":"Початок ночі","delay":"Бездіяльність (сек.)","panel":"Не блокувати екран","different":"Виберіть різний час початку дня та ночі",
   "chooseLanguage": "Виберіть мову", "langLocal": "Українська",
   "appearance": "Оформлення", "light": "Світла", "dark": "Темна",
@@ -20,6 +21,7 @@
   "room_living": "Вітальня", "room_kitchen": "Кухня", "room_hall": "Передпокій"
  },
  "en": {
+  "passwordLogin":"Sign in via Yoko","loginError":"Login or network error","snapshot":"State snapshot",
   "dayLevel":"Day brightness","nightLevel":"Night brightness","dayStart":"Day starts","nightStart":"Night starts","delay":"Idle time (sec)","panel":"Keep display awake","different":"Day and night must start at different times",
   "chooseLanguage": "Choose a language", "langLocal": "Українська",
   "appearance": "Appearance", "light": "Light", "dark": "Dark",
