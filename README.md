@@ -21,4 +21,6 @@ HAmini — вільна програма під GNU GPL v3.0 без гарант
 
 Складальник [Meow](https://github.com/sqmrak/meow) поширюється за GPL-3.0-only, але є окремим інструментом і не входить до IPA. Використана ревізія та повідомлення сторонніх компонентів перелічені в [THIRD-PARTY-NOTICES.md](THIRD-PARTY-NOTICES.md).
 
+Built with [meow](https://github.com/sqmrak/meow) by [@sqmrak](https://github.com/sqmrak).
+
 [Збірка та залежності](README.en.md)
