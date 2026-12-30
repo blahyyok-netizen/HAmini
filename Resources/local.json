@@ -1,12 +1,13 @@
 {
  "_meta": {"primary": "uk", "dateLocale": "uk_UA"},
  "uk": {
+  "retryState":"Оновлюю дані. Повторіть команду після оновлення.",
   "passwordLogin":"Увійти через Yoko","loginError":"Помилка входу або мережі","snapshot":"Знімок станів",
   "dayLevel":"Яскравість удень","nightLevel":"Яскравість уночі","dayStart":"Початок дня","nightStart":"Початок ночі","delay":"Бездіяльність (сек.)","panel":"Не блокувати екран","different":"Виберіть різний час початку дня та ночі",
   "chooseLanguage": "Виберіть мову", "langLocal": "Українська",
   "appearance": "Оформлення", "light": "Світла", "dark": "Темна",
   "connection": "Підключення", "serverUrl": "Адреса Home Assistant", "token": "Токен доступу",
-  "demoMode": "Автономне демо", "httpWarning": "Лише перегляд. HTTP не шифрує токен: використовуйте лише домашню мережу.",
+  "demoMode": "Автономне демо", "httpWarning": "HTTP передає пароль, токен і команди без шифрування. Продовжуйте лише в довіреній мережі.",
   "yourDevices": "Ваші пристрої", "continueBtn": "Продовжити", "done": "Готово", "back": "Назад",
   "home": "Дім", "devicesTab": "Пристрої", "settings": "Параметри",
   "language": "Мова", "theme": "Тема", "standbyNow": "Режим очікування зараз",
@@ -21,12 +22,13 @@
   "room_living": "Вітальня", "room_kitchen": "Кухня", "room_hall": "Передпокій"
  },
  "en": {
+  "retryState":"Refreshing states. Retry after the update.",
   "passwordLogin":"Sign in via Yoko","loginError":"Login or network error","snapshot":"State snapshot",
   "dayLevel":"Day brightness","nightLevel":"Night brightness","dayStart":"Day starts","nightStart":"Night starts","delay":"Idle time (sec)","panel":"Keep display awake","different":"Day and night must start at different times",
   "chooseLanguage": "Choose a language", "langLocal": "Українська",
   "appearance": "Appearance", "light": "Light", "dark": "Dark",
   "connection": "Connection", "serverUrl": "Home Assistant URL", "token": "Access token",
-  "demoMode": "Offline demo", "httpWarning": "Read only here. HTTP does not encrypt your token: use a trusted home network only.",
+  "demoMode": "Offline demo", "httpWarning": "HTTP sends passwords, tokens and commands without encryption. Continue only on a trusted network.",
   "yourDevices": "Your devices", "continueBtn": "Continue", "done": "Done", "back": "Back",
   "home": "Home", "devicesTab": "Devices", "settings": "Settings",
   "language": "Language", "theme": "Theme", "standbyNow": "Standby now",
