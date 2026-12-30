@@ -1,6 +1,7 @@
 {
  "_meta": {"primary": "uk", "dateLocale": "uk_UA"},
  "uk": {
+  "noRoom":"Без кімнати","unbound":"Без пристрою",
   "reconnect":"Немає зв’язку. Повторюю підключення…","expiredSession":"Увійдіть знову через налаштування","connecting":"Підключення…",
   "noData":"Немає свіжих даних","storageError":"Не вдалося змінити збережений вхід. Перевірте доступ до в’язки ключів.",
   "retryState":"Оновлюю дані. Повторіть команду після оновлення.",
@@ -24,6 +25,7 @@
   "room_living": "Вітальня", "room_kitchen": "Кухня", "room_hall": "Передпокій"
  },
  "en": {
+  "noRoom":"No room","unbound":"No device",
   "reconnect":"Offline. Reconnecting…","expiredSession":"Sign in again from Settings","connecting":"Connecting…",
   "noData":"No recent data","storageError":"Could not update the saved login. Check Keychain access.",
   "retryState":"Refreshing states. Retry after the update.",
