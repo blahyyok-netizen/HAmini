@@ -1,6 +1,7 @@
 {
  "_meta": {"primary": "uk", "dateLocale": "uk_UA"},
  "uk": {
+  "noData":"Немає свіжих даних","storageError":"Не вдалося змінити збережений вхід. Перевірте доступ до в’язки ключів.",
   "retryState":"Оновлюю дані. Повторіть команду після оновлення.",
   "passwordLogin":"Увійти через Yoko","loginError":"Помилка входу або мережі","snapshot":"Знімок станів",
   "dayLevel":"Яскравість удень","nightLevel":"Яскравість уночі","dayStart":"Початок дня","nightStart":"Початок ночі","delay":"Бездіяльність (сек.)","panel":"Не блокувати екран","different":"Виберіть різний час початку дня та ночі",
@@ -22,6 +23,7 @@
   "room_living": "Вітальня", "room_kitchen": "Кухня", "room_hall": "Передпокій"
  },
  "en": {
+  "noData":"No recent data","storageError":"Could not update the saved login. Check Keychain access.",
   "retryState":"Refreshing states. Retry after the update.",
   "passwordLogin":"Sign in via Yoko","loginError":"Login or network error","snapshot":"State snapshot",
   "dayLevel":"Day brightness","nightLevel":"Night brightness","dayStart":"Day starts","nightStart":"Night starts","delay":"Idle time (sec)","panel":"Keep display awake","different":"Day and night must start at different times",
