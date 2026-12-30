@@ -74,7 +74,10 @@
     "authHint": "Логін і пароль або токен доступу",
     "unavailable": "Недоступно",
     "unknown": "Немає даних",
-    "open": "Відкрито"
+    "open": "Відкрито",
+    "about": "Про програму",
+    "sourceCode": "https://github.com/blahyyok-netizen/HAmini",
+    "legalHeader": "HAmini 2.0 — Copyright (C) 2026 HAmini contributors. Програма поширюється за GNU GPL v3.0 без гарантій. Повний текст ліцензії та повідомлення сторонніх компонентів наведено нижче. Вихідний код: https://github.com/blahyyok-netizen/HAmini"
   },
   "en": {
     "noRoom": "No room",
@@ -147,6 +150,9 @@
     "authHint": "Username and password or access token",
     "unavailable": "Unavailable",
     "unknown": "Unknown",
-    "open": "Open"
+    "open": "Open",
+    "about": "About",
+    "sourceCode": "https://github.com/blahyyok-netizen/HAmini",
+    "legalHeader": "HAmini 2.0 — Copyright (C) 2026 HAmini contributors. This program is distributed under GNU GPL v3.0 without warranty. The full license and third-party notices are shown below. Source code: https://github.com/blahyyok-netizen/HAmini"
   }
 }
