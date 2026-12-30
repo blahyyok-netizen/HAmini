@@ -1,6 +1,7 @@
 {
  "_meta": {"primary": "uk", "dateLocale": "uk_UA"},
  "uk": {
+  "reconnect":"Немає зв’язку. Повторюю підключення…","expiredSession":"Увійдіть знову через налаштування","connecting":"Підключення…",
   "noData":"Немає свіжих даних","storageError":"Не вдалося змінити збережений вхід. Перевірте доступ до в’язки ключів.",
   "retryState":"Оновлюю дані. Повторіть команду після оновлення.",
   "passwordLogin":"Увійти через Yoko","loginError":"Помилка входу або мережі","snapshot":"Знімок станів",
@@ -23,6 +24,7 @@
   "room_living": "Вітальня", "room_kitchen": "Кухня", "room_hall": "Передпокій"
  },
  "en": {
+  "reconnect":"Offline. Reconnecting…","expiredSession":"Sign in again from Settings","connecting":"Connecting…",
   "noData":"No recent data","storageError":"Could not update the saved login. Check Keychain access.",
   "retryState":"Refreshing states. Retry after the update.",
   "passwordLogin":"Sign in via Yoko","loginError":"Login or network error","snapshot":"State snapshot",
